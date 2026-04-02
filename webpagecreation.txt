@@ -1,0 +1,52 @@
+html>
+    <h1> BROCODE BOOTCAMP </h1>
+    
+    <head>
+        <title><b>BROCODE</b></title>
+    </head>
+    <body>
+        <h2>Log In Form</h2>
+        <form>
+            <table>
+            <tr>
+           <td>Username:</td>
+           <td><input type="text"></td>
+            </tr>
+            <tr>
+                <br>
+                <td>Password:</td>
+                <td><input type="password"></td>
+            </tr>
+            <tr>
+                <br>
+                <td align="center"><input type="submit" value=login></td>
+            </tr>
+        </table>
+        </form>
+        <br>
+        <h2> Sign Up Form</h2>
+        <form>
+            <table>
+                <tr>
+                    <td>Username:</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td><input type="email"></td>
+                </tr>
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password"></td>
+                <tr>
+                    <br>
+                    <td><input type="submit" value=signup textalign="center"></td>
+                </tr>
+                </tr>
+            </table>
+        </form>
+
+        
+       
+    </body>
+</html>
